@@ -1,0 +1,86 @@
+name: Submit an open-source project
+description: Suggest an open-source project for the CodeItThru showcase.
+title: "[Showcase]: "
+labels: ["project-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have something you've built or discovered? We'd love to take a look!
+
+        Please provide accurate information. Submitting a project doesn't guarantee it will be featured.
+
+  - type: input
+    id: project_name
+    attributes:
+      label: Project name
+      description: What's the name of the project?
+      placeholder: My Awesome Project
+    validations:
+      required: true
+
+  - type: input
+    id: repository
+    attributes:
+      label: Repository or official website
+      description: Link to the original project.
+      placeholder: https://github.com/username/project
+    validations:
+      required: true
+
+  - type: input
+    id: creator
+    attributes:
+      label: Creator or maintainer
+      description: Who created or maintains this project?
+      placeholder: GitHub username or name
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Project description
+      description: What does it do, and why should people check it out?
+      placeholder: Tell us about your project...
+    validations:
+      required: true
+
+  - type: input
+    id: license
+    attributes:
+      label: License
+      description: Which open-source license does it use?
+      placeholder: MIT, Apache-2.0, GPL-3.0, etc.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: status
+    attributes:
+      label: Development status
+      options:
+        - Active
+        - In development
+        - Experimental
+        - Archived
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Anything else?
+      description: Add screenshots, documentation links, or other useful information.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have permission to submit this project, or I am its creator/maintainer.
+          required: true
+        - label: I confirm that the project has a publicly accessible source repository and an open-source license.
+          required: true
