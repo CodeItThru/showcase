@@ -10,4 +10,4 @@ _No projects featured yet. Be the first to share one!_
 
 ---
 
-Want your project featured? [Submit it here](../issues/new?template=project-submission.yml).
+Want your project featured? [Submit it here](https://github.com/CodeItThru/showcase/issues/new?template=project-submission.yml).
